@@ -2237,6 +2237,83 @@
             </div>
         </div>
     </div>
+    <!-- ================= OPPORTUNITY MANAGEMENT SECTION ================= -->
+<div class="dash-section" id="opportunitySection">
+
+    <h4 style="font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 600; margin-bottom: 20px;">
+        Opportunity Management
+    </h4>
+
+    <!-- CREATE OPPORTUNITY -->
+    <div class="students-table-card" style="margin-bottom:20px;">
+        <h4>Create Opportunity</h4>
+
+        <form id="opportunityForm" style="display:flex; gap:12px; flex-wrap:wrap; margin-top:10px;">
+            
+            <input type="text" id="oppName" placeholder="Opportunity Name"
+                style="padding:10px; border:1px solid #ccc; border-radius:6px; flex:1;" required>
+
+            <input type="text" id="oppDescription" placeholder="Description"
+                style="padding:10px; border:1px solid #ccc; border-radius:6px; flex:2;" required>
+
+            <button type="submit" class="action-btn primary">
+                Create
+            </button>
+
+        </form>
+    </div>
+
+    <!-- DISPLAY OPPORTUNITIES -->
+    <div class="students-table-card">
+        <h4>All Opportunities</h4>
+
+        <div class="opportunities-grid"
+            style="display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:15px; margin-top:15px;">
+        </div>
+    </div>
+
+</div>
+<!-- ================= OPPORTUNITY MANAGEMENT SECTION ================= -->
+<div class="dash-section" id="opportunitySection">
+
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px;">
+        <h4 style="font-family:'Playfair Display'; font-size:22px;">Opportunities & Certifications</h4>
+
+       <button class="action-btn primary" onclick="openOpportunityForm()">
+    + Add New Opportunity
+        </button>
+    </div>
+
+    <div class="opportunities-grid"
+         style="display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:20px;">
+    </div>
+
+</div>
+<!-- ================= OPPORTUNITY MODAL ================= -->
+<div id="oppModal"
+     style="display:none; position:fixed; top:0; left:0; width:100%; height:100%;
+     background:rgba(0,0,0,0.5); z-index:999;">
+
+    <div style="background:white; width:400px; margin:100px auto; padding:25px; border-radius:10px;">
+
+        <h3 style="margin-bottom:15px;">Add Opportunity</h3>
+
+        <form id="opportunityForm">
+
+            <input type="text" id="oppName" placeholder="Opportunity Name"
+                   style="width:100%; margin-bottom:10px; padding:10px;" required>
+
+            <input type="text" id="oppDescription" placeholder="Description"
+                   style="width:100%; margin-bottom:10px; padding:10px;" required>
+
+            <button type="submit" class="action-btn primary">Create</button>
+            <button type="button" onclick="closeOpportunityForm()" style="margin-left:10px;">Cancel</button>
+
+        </form>
+
+    </div>
+</div>
+
 
 
     <script src="admin.js"></script>
